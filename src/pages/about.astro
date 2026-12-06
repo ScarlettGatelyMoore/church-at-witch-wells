@@ -3,7 +3,78 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 ---
 <SiteLayout title="About Us">
   <main class="inner-page">
-    <header class="page-hero"><p class="eyebrow">Our church · Our community</p><h1>A faith that brings<br /><em>us together.</em></h1><p>Church at Witch Wells is a community gathering in the Arizona countryside to worship, study God's Word, and encourage one another in faith.</p></header>
-    <section class="prose-section"><h2>More than a Sunday morning</h2><p>We believe the life of a church is found in its people: in worship, prayer, fellowship, service, and the simple act of making room for one another. Whether you're new to the area, visiting, or looking for a church family, we hope you'll feel at home.</p><h2>Growing together in Christ</h2><p>Our gatherings create opportunities to open the Bible, ask questions, learn, pray, share a meal, and walk through life's seasons together.</p><div class="note-box"><p class="eyebrow">A note about our beliefs</p><p>We want this page to accurately express the church's own statement of faith. The wording should be supplied or approved by church leadership before publication.</p></div></section>
+    <header class="page-hero">
+      <p class="eyebrow">Our church · Our community</p>
+      <h1>A faith that brings<br /><em>us together.</em></h1>
+      <p>Church at Witch Wells is a community gathering in the Arizona countryside to worship, study God's Word, and encourage one another in faith.</p>
+    </header>
+
+    <section class="about-intro">
+      <div class="about-photo-wrap">
+        <img
+          class="about-photo"
+          src="/images/church-exterior.jpg"
+          alt="The Church at Witch Wells building beneath a clear Arizona sky, with a cross above the entrance"
+          loading="lazy"
+        />
+        <p class="about-photo-caption">Our church in Witch Wells, Arizona</p>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">A place to gather</p>
+        <h2>Rooted here.<br /><em>Growing together.</em></h2>
+        <p>We're a local church in the Arizona countryside. This is where our community comes together to worship, open God's Word, pray, share meals, and encourage one another.</p>
+        <p>Whether you're visiting the area, new to the community, or looking for a church family, we would be glad to welcome you.</p>
+        <a class="button button-dark" href="/contact/">Plan a Visit</a>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <h2>More than a Sunday morning</h2>
+      <p>We believe the life of a church is found in its people: in worship, prayer, fellowship, service, and the simple act of making room for one another. Whether you're new to the area, visiting, or looking for a church family, we hope you'll feel at home.</p>
+      <h2>Growing together in Christ</h2>
+      <p>Our gatherings create opportunities to open the Bible, ask questions, learn, pray, share a meal, and walk through life's seasons together.</p>
+      <div class="note-box">
+        <p class="eyebrow">A note about our beliefs</p>
+        <p>We want this page to accurately express the church's own statement of faith. The wording should be supplied or approved by church leadership before publication.</p>
+      </div>
+    </section>
   </main>
+  <style>
+    .about-intro {
+      width: min(1100px, 88%);
+      margin: 0 auto;
+      padding: 5.5rem 0 2rem;
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: clamp(2rem, 6vw, 5rem);
+      align-items: center;
+    }
+    .about-photo-wrap { margin: 0; }
+    .about-photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: center;
+      box-shadow: 0 16px 38px rgba(41, 44, 37, .14);
+    }
+    .about-photo-caption {
+      margin: .7rem 0 0;
+      color: var(--muted);
+      font-size: .78rem;
+      letter-spacing: .04em;
+    }
+    .about-copy h2 {
+      margin: .25rem 0 1.2rem;
+      color: var(--forest);
+      font-size: clamp(2rem, 4vw, 3.1rem);
+    }
+    .about-copy > p:not(.eyebrow) {
+      color: var(--muted);
+    }
+    .about-copy .button { margin-top: 1rem; }
+    @media (max-width: 800px) {
+      .about-intro { grid-template-columns: 1fr; padding-top: 3rem; }
+    }
+  </style>
 </SiteLayout>
