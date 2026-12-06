@@ -1,0 +1,72 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+---
+<SiteLayout title="Events" description="Upcoming gatherings, celebrations, and community events at The Church at Witch Wells in Arizona.">
+  <main class="inner-page events-page">
+    <header class="page-hero">
+      <p class="eyebrow">Fellowship · Community · Celebration</p>
+      <h1>There's always<br /><em>room for one more.</em></h1>
+      <p>From seasonal celebrations to simple times around the table, we love bringing people together. You're invited.</p>
+    </header>
+
+    <section class="events-content">
+      <p class="eyebrow">Next up</p>
+      <article class="event-feature">
+        <div class="event-date-block">
+          <span>DEC</span>
+          <strong>13</strong>
+          <small>SUNDAY</small>
+        </div>
+        <div class="event-main">
+          <p class="event-kicker">Open to the community · Bring a friend!</p>
+          <h2>Christmas Cookie Exchange</h2>
+          <p>Let's bake up some favorite Christmas cookies and exchange them! Come enjoy a sweet afternoon of Christmas cheer and fellowship at The Church at Witch Wells.</p>
+          <div class="event-facts">
+            <div><span class="fact-label">When</span><strong>Sunday, December 13, 2026</strong><span>1:00 PM – 2:30 PM</span></div>
+            <div><span class="fact-label">Where</span><strong>The Church at Witch Wells</strong></div>
+          </div>
+          <div class="bring-box">
+            <h3>What to bring</h3>
+            <ul>
+              <li>About 3 dozen homemade cookies or bars.</li>
+              <li>Homemade only — not store bought.</li>
+              <li>No hard and fast rules. Think outside the box; old-fashioned dipped pretzels are a great option!</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      <p class="events-note">Have questions or want to help with an event? Email <a href="mailto:cawwevents@gmail.com">cawwevents@gmail.com</a>.</p>
+    </section>
+
+    <section class="past-events">
+      <p class="eyebrow">More than a calendar</p>
+      <h2>Making memories<br /><em>and sharing life.</em></h2>
+      <p>Check back for more church gatherings, seasonal celebrations, potlucks, and community announcements. We look forward to seeing you!</p>
+    </section>
+  </main>
+  <style>
+    .events-content { width: min(100% - 3rem, 1060px); margin: 0 auto; padding: 4.5rem 0 5rem; }
+    .event-feature { display: grid; grid-template-columns: 120px 1fr; gap: 2rem; margin-top: 1.25rem; padding: clamp(1.5rem, 4vw, 3rem); background: #f4efe4; border: 1px solid #ded2bc; border-radius: 8px; box-shadow: 0 16px 45px #2c35251a; }
+    .event-date-block { align-self: start; display: flex; flex-direction: column; align-items: center; padding: 1rem .75rem; background: #29382e; color: #f8f0df; border-radius: 5px; }
+    .event-date-block span, .event-date-block small { font-size: .72rem; letter-spacing: .16em; }
+    .event-date-block strong { font-family: Georgia, serif; font-size: 3.5rem; line-height: 1.1; color: #d7b878; }
+    .event-kicker { color: #8b6538; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .event-main h2 { margin: .35rem 0 1rem; color: #29382e; font: 500 clamp(2rem, 4vw, 3rem)/1.1 Georgia, serif; }
+    .event-main > p:not(.event-kicker) { max-width: 680px; color: #5e6258; line-height: 1.8; }
+    .event-facts { display: flex; flex-wrap: wrap; gap: 2.5rem; margin: 1.75rem 0; padding: 1.25rem 0; border-top: 1px solid #d9cdb8; border-bottom: 1px solid #d9cdb8; }
+    .event-facts div { display: grid; gap: .25rem; }
+    .fact-label { color: #8b6538; font-size: .7rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    .event-facts strong { color: #29382e; }
+    .event-facts span:not(.fact-label) { color: #66685f; font-size: .92rem; }
+    .bring-box { padding: 1.25rem 1.5rem; background: #fffaf0; border-left: 3px solid #b58b4c; }
+    .bring-box h3 { margin: 0 0 .5rem; color: #29382e; font: 600 1.25rem Georgia, serif; }
+    .bring-box ul { margin: 0; padding-left: 1.2rem; color: #5e6258; line-height: 1.8; }
+    .events-note { margin-top: 1.5rem; color: #62665d; }
+    .events-note a { color: #8b6538; font-weight: 700; }
+    .past-events { padding: 4rem 1.5rem 5rem; text-align: center; background: #e9e3d5; }
+    .past-events h2 { color: #29382e; font: 500 clamp(2rem, 4vw, 3rem)/1.15 Georgia, serif; }
+    .past-events h2 em { color: #8b6538; font-weight: 400; }
+    .past-events > p:last-child { max-width: 620px; margin: 1rem auto 0; color: #5e6258; line-height: 1.8; }
+    @media (max-width: 640px) { .event-feature { grid-template-columns: 1fr; gap: 1.25rem; } .event-date-block { width: 90px; } .event-facts { gap: 1.25rem; } }
+  </style>
+</SiteLayout>
