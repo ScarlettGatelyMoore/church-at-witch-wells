@@ -35,6 +35,26 @@ import SiteLayout from '../layouts/SiteLayout.astro';
           </div>
         </div>
       </article>
+      <article class="event-feature movie-event">
+        <div class="event-date-block movie-date">
+          <span>DEC</span>
+          <strong>18</strong>
+          <small>FRIDAY</small>
+        </div>
+        <div class="event-main">
+          <p class="event-kicker">An evening of Christmas fellowship</p>
+          <h2>Movie Night: <em>It's a Wonderful Life</em></h2>
+          <p>Join us for a cozy movie night as we enjoy the Christmas classic <em>It's a Wonderful Life</em> together.</p>
+          <div class="event-facts">
+            <div><span class="fact-label">When</span><strong>Friday, December 18, 2026</strong><span>6:00 PM</span></div>
+            <div><span class="fact-label">Where</span><strong>Church of Witch Well</strong></div>
+          </div>
+          <div class="movie-snacks">
+            <span aria-hidden="true">✦</span>
+            <p><strong>We'll provide the treats!</strong><br />Popcorn, cookies, coffee, and hot chocolate will be provided.</p>
+          </div>
+        </div>
+      </article>
       <p class="events-note">Have questions or want to help with an event? Email <a href="mailto:cawwevents@gmail.com">cawwevents@gmail.com</a>.</p>
     </section>
 
@@ -61,6 +81,15 @@ import SiteLayout from '../layouts/SiteLayout.astro';
     .bring-box { padding: 1.25rem 1.5rem; background: #fffaf0; border-left: 3px solid #b58b4c; }
     .bring-box h3 { margin: 0 0 .5rem; color: #29382e; font: 600 1.25rem Georgia, serif; }
     .bring-box ul { margin: 0; padding-left: 1.2rem; color: #5e6258; line-height: 1.8; }
+    .movie-event { margin-top: 1.5rem; background: #e9eef0; border-color: #cbd8dc; }
+    .movie-date { background: #31566e; }
+    .movie-date strong { color: #f0d49b; }
+    .movie-event .event-kicker { color: #426c86; }
+    .movie-event .event-main h2 em { color: #a47b3f; }
+    .movie-snacks { display: flex; align-items: center; gap: 1rem; margin-top: 1.4rem; padding: 1rem 1.25rem; background: #f8f5ed; border-left: 3px solid #b58b4c; }
+    .movie-snacks > span { color: #b58b4c; font-size: 1.8rem; }
+    .movie-snacks p { margin: 0; color: #5e6258; line-height: 1.6; }
+    .movie-snacks strong { color: #29382e; }
     .events-note { margin-top: 1.5rem; color: #62665d; }
     .events-note a { color: #8b6538; font-weight: 700; }
     .past-events { padding: 4rem 1.5rem 5rem; text-align: center; background: #e9e3d5; }
