@@ -44,6 +44,18 @@ import { site } from '../data/site';
       <div class="home-event-art" role="img" aria-label="Christmas cookies and warm holiday decorations"></div>
     </section>
 
+    <section class="home-next-event">
+      <div class="wrap next-event-inner">
+        <div class="next-event-date"><span>DEC</span><strong>18</strong><small>FRIDAY</small></div>
+        <div class="next-event-copy">
+          <p class="eyebrow">Coming up next</p>
+          <h2>Christmas Movie Night</h2>
+          <p>Join us at 6:00 PM for <em>It's a Wonderful Life</em>. Popcorn, cookies, coffee, and hot chocolate will be provided.</p>
+        </div>
+        <a class="button button-dark" href="/events/">Movie night details <span>→</span></a>
+      </div>
+    </section>
+
     <section class="gather-band">
       <div class="wrap gather-inner">
         <div><p class="eyebrow light">Gather with us</p><h2>There's a seat<br /><em>at the table.</em></h2></div>
@@ -71,4 +83,20 @@ import { site } from '../data/site';
       <div class="wrap invite-inner"><div><p class="eyebrow light">You are welcome here</p><h2>Come worship with us.</h2><p>We look forward to meeting you.</p></div><a class="button button-gold" href="/contact/">Plan Your Visit <span>→</span></a></div>
     </section>
   </main>
+
+  <style>
+    .home-next-event { padding: 2.5rem 0; background: #e9eef0; border-top: 1px solid #d4dfe2; border-bottom: 1px solid #d4dfe2; }
+    .next-event-inner { display: grid; grid-template-columns: 78px 1fr auto; gap: 1.5rem; align-items: center; }
+    .next-event-date { display: flex; flex-direction: column; align-items: center; padding: .7rem .5rem; background: #31566e; color: #f8f0df; border-radius: 4px; }
+    .next-event-date span, .next-event-date small { font-size: .65rem; letter-spacing: .14em; }
+    .next-event-date strong { font: 700 2.1rem/1.1 Georgia, serif; color: #f0d49b; }
+    .next-event-copy .eyebrow { margin-bottom: .2rem; color: #426c86; }
+    .next-event-copy h2 { margin: 0; color: #29382e; font-size: clamp(1.5rem, 3vw, 2.1rem); }
+    .next-event-copy p:last-child { margin: .35rem 0 0; color: #5e6258; }
+    @media(max-width: 700px) {
+      .next-event-inner { grid-template-columns: 68px 1fr; gap: 1rem; }
+      .next-event-inner > .button { grid-column: 1 / -1; justify-self: start; }
+    }
+  </style>
+
 </SiteLayout>
