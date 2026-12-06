@@ -1,0 +1,14 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { site } from '../data/site';
+---
+<SiteLayout title="Sermons">
+  <main class="inner-page">
+    <header class="page-hero"><p class="eyebrow">Listen · Learn · Grow</p><h1>God's Word for<br /><em>everyday life.</em></h1><p>Stay connected with Church at Witch Wells through our recorded sermons.</p></header>
+    <section class="sermon-page-card">
+      <div class="sermon-placeholder"><span class="play-button">▶</span><span class="youtube-label">CHURCH AT WITCH WELLS</span></div>
+      <div class="sermon-page-copy"><p class="eyebrow">Watch and worship with us</p><h2>Recent messages</h2><p>Visit our YouTube channel to watch the latest sermons and explore the message archive.</p><a class="button button-dark" href={site.youtube} target="_blank" rel="noopener noreferrer">Visit our YouTube channel ↗</a></div>
+    </section>
+    <p class="small-note">Videos are hosted by YouTube. Selecting the button opens the church's channel in a new tab.</p>
+  </main>
+</SiteLayout>
