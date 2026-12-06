@@ -1,23 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" role="img" aria-labelledby="title desc">
-  <title id="title">Church at Witch Well</title>
-  <desc id="desc">A barn-shaped outline frames a horse, a kneeling figure, and a cross, beside the words Church at Witch Well.</desc>
-  <g fill="none" stroke="#29382e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M28 218V95l28-9 13-52L156 8l87 26 13 52 28 9v123H28Z"/>
-    <path d="M30 218h254"/>
-    <path d="M215 83v135m-26-105h52"/>
-  </g>
-  <g fill="#29382e">
-    <!-- Horse silhouette -->
-    <path d="M65 128c10-18 28-25 47-22l24 5 20-7 18 6 13 18-8 10-10-5-7 19-2 48h-13l-5-43-11 1-9 42h-13l1-47-18-4-10 14-8 37H62l8-50-10-12 5-10Z"/>
-    <path d="M173 119l12-13 9 4-5 14-9 7Z"/>
-    <!-- Kneeling person, simplified faithful silhouette -->
-    <path d="M190 155c7-13 17-21 28-22l11 6 2 14-8 13-4 18 20 12 4 15h-43l-5-13-18-7 4-15 11-21-2 0Z"/>
-    <path d="M207 135c-3-10 2-19 11-22 9-2 15 5 14 14-1 8-8 13-16 12Z"/>
-    <path d="M218 164l18-13 9 7-14 20-14 4Z"/>
-    <path d="M194 199l-22 14h-19l-3-7 22-18 16-2Z"/>
-  </g>
-  <g fill="#29382e" font-family="Georgia, 'Times New Roman', serif" font-weight="700">
-    <text x="340" y="105" font-size="62" letter-spacing="-2">CHURCH AT</text>
-    <text x="340" y="178" font-size="62" letter-spacing="-2">WITCH WELL</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342 104" role="img" aria-labelledby="title">
+<title id="title">Church at Witch Well</title>
+<g fill="none" stroke="#29382e" stroke-width="3.2" stroke-linejoin="round">
+<path d="M54 75V38l12-4 5-21 23-8 24 8 6 21 11 4v37H54Z"/>
+</g>
+<g fill="#29382e">
+<!-- Horse, facing right -->
+<path d="M66 40c3-5 9-7 16-6l10 2 8-2 7 3 5 8-4 5-5-2-4 8-1 17h-5l-2-15-6 1-3 14h-5l1-16-8-2-5 5-3 13h-5l3-18-3-8 4-7Z"/>
+<!-- Cross behind the kneeling figure -->
+<path d="M112 25h4v13h10v4h-10v29h-4V42h-9v-4h9Z"/>
+<!-- Kneeling person, facing the cross -->
+<path d="M105 48c2-5 6-8 10-8l4 3-1 7-4 4-1 8 8 6 1 7h-19l-1-5-8-3 2-7 7-12Z"/>
+<path d="M108 41c-1-4 1-7 5-8 4-1 6 2 6 5s-3 5-6 5-4-1-5-2Z"/>
+<path d="M104 68l-10 7h-9l-1-3 10-8 8-1Z"/>
+</g>
+<g fill="#29382e" font-family="Georgia,'Times New Roman',serif" font-weight="700">
+<text x="150" y="42" font-size="22" letter-spacing="-.7">CHURCH AT</text>
+<text x="150" y="72" font-size="22" letter-spacing="-.7">WITCH WELL</text>
+</g>
 </svg>
