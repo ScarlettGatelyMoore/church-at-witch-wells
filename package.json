@@ -9,7 +9,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "deploy": "npm run build && test -n \"$CHURCH_DEPLOY_HOST\" && test -n \"$CHURCH_DEPLOY_USER\" && test -n \"$CHURCH_DEPLOY_PATH\" && rsync -e 'ssh -p 333' -avz --delete dist/ \"$CHURCH_DEPLOY_USER@$CHURCH_DEPLOY_HOST:$CHURCH_DEPLOY_PATH/\""
+    "deploy": "npm run build && rsync -e 'ssh -p 333' -avz --delete dist/ scarlett@churchatwitchwells.org:/var/www/html/churchatwitchwells.org/"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.2",
