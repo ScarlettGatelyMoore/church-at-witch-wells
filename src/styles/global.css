@@ -24,6 +24,8 @@ a { color: inherit; }
 .site-header { min-height: 82px; padding: 0 clamp(1.2rem, 5vw, 5rem); display:flex; align-items:center; justify-content:space-between; gap:2rem; background:var(--paper); border-bottom:1px solid var(--line); }
 .brand { display:flex; align-items:center; gap:.75rem; text-decoration:none; color:var(--forest); font-family:'Libre Baskerville',serif; font-size:1.12rem; font-weight:700; white-space:nowrap; }
 .brand small { font-size:.7em; font-weight:400; color:var(--muted); }
+.brand-logo { display:block; width:clamp(175px,20vw,230px); height:auto; }
+.footer-brand .brand-logo { filter:brightness(0) invert(1); width:220px; }
 .brand-mark { display:grid; place-items:center; width:37px; height:37px; border:1px solid var(--gold); color:var(--gold); border-radius:50%; font-size:1.2rem; }
 .site-header nav { display:flex; align-items:center; gap:clamp(.8rem,2.2vw,2rem); }
 .site-header nav a { color:var(--forest); text-decoration:none; font-size:.88rem; font-weight:600; }
