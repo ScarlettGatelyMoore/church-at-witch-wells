@@ -1,0 +1,52 @@
+---
+import { site } from '../data/site';
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { title = site.name, description = site.description } = Astro.props;
+const pageTitle = title === site.name ? title : `${title} | ${site.name}`;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#29382e" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href={new URL(Astro.url.pathname, site.url)} />
+    <title>{pageTitle}</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Church at Witch Wells home">
+        <span class="brand-mark" aria-hidden="true">✝</span>
+        <span>Church <small>at</small> Witch Wells</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="/about/">About</a>
+        <a href="/gather/">Gather</a>
+        <a href="/sermons/">Sermons</a>
+        <a href="/community/">Community</a>
+        <a class="nav-visit" href="/contact/">Visit Us</a>
+      </nav>
+    </header>
+    <slot />
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div>
+          <a class="brand footer-brand" href="/"> <span class="brand-mark">✝</span><span>Church <small>at</small> Witch Wells</span></a>
+          <p>A place of faith, fellowship, and community in the Arizona countryside.</p>
+        </div>
+        <div class="footer-links">
+          <a href="/about/">About</a><a href="/sermons/">Sermons</a><a href="/contact/">Plan a Visit</a>
+          <a href={site.youtube} target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>Rooted in faith. Growing together.</span><span>© {new Date().getFullYear()} Church at Witch Wells</span></div>
+    </footer>
+  </body>
+</html>
