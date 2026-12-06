@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+
+:root {
+  color-scheme: light;
+  --forest: #29382e;
+  --forest-deep: #1d2a22;
+  --sage: #78836d;
+  --sage-light: #e9eadf;
+  --cream: #f5f0e5;
+  --paper: #fbf8f0;
+  --ink: #292c25;
+  --muted: #717266;
+  --gold: #c7a76a;
+  --gold-light: #ddc797;
+  --line: #ded8c9;
+  font-family: 'DM Sans', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.7; }
+a { color: inherit; }
+.site-header { min-height: 82px; padding: 0 clamp(1.2rem, 5vw, 5rem); display:flex; align-items:center; justify-content:space-between; gap:2rem; background:var(--paper); border-bottom:1px solid var(--line); }
+.brand { display:flex; align-items:center; gap:.75rem; text-decoration:none; color:var(--forest); font-family:'Libre Baskerville',serif; font-size:1.12rem; font-weight:700; white-space:nowrap; }
+.brand small { font-size:.7em; font-weight:400; color:var(--muted); }
+.brand-mark { display:grid; place-items:center; width:37px; height:37px; border:1px solid var(--gold); color:var(--gold); border-radius:50%; font-size:1.2rem; }
+.site-header nav { display:flex; align-items:center; gap:clamp(.8rem,2.2vw,2rem); }
+.site-header nav a { color:var(--forest); text-decoration:none; font-size:.88rem; font-weight:600; }
+.site-header nav a:hover { color:#9a7945; }
+.site-header nav .nav-visit { padding:.62rem 1rem; background:var(--forest); color:#fff; }
+.hero { min-height:650px; position:relative; display:flex; align-items:center; overflow:hidden; color:#fff; background:#38463a; }
+.hero-photo { position:absolute; inset:0; background-image:linear-gradient(90deg,rgba(23,33,25,.82),rgba(23,33,25,.47) 55%,rgba(23,33,25,.12)),url('/images/arizona-desert-hero.jpg'); background-size:cover; background-position:center 54%; }
+.hero-shade { position:absolute; inset:0; background:linear-gradient(0deg,rgba(19,28,22,.45),transparent 38%); }
+.hero-content { position:relative; z-index:1; width:min(1120px,90%); margin:0 auto; padding:7rem 0 8rem; }
+.eyebrow { margin:0 0 1rem; color:#917448; text-transform:uppercase; letter-spacing:.18em; font-size:.72rem; font-weight:700; }
+.eyebrow.light { color:var(--gold-light); }
+h1,h2,h3 { font-family:'Libre Baskerville',serif; line-height:1.22; font-weight:400; }
+.hero h1 { max-width:850px; margin:0 0 1.5rem; font-size:clamp(2.7rem,6.5vw,5.6rem); letter-spacing:-.045em; }
+h1 em,h2 em { color:var(--gold); font-weight:400; }
+.hero-copy { max-width:590px; color:#f0eee7; font-size:1.08rem; line-height:1.85; }
+.button-row { display:flex; gap:.85rem; flex-wrap:wrap; margin-top:2rem; }
+.button { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; min-height:48px; padding:.75rem 1.25rem; text-decoration:none; font-weight:700; font-size:.88rem; transition:transform .18s,background .18s; }
+.button:hover { transform:translateY(-2px); }
+.button-gold { background:var(--gold); color:#25281f; }
+.button-outline { border:1px solid rgba(255,255,255,.7); color:white; background:rgba(255,255,255,.07); }
+.button-dark { background:var(--forest); color:white; }
+.hero-caption { position:absolute; right:5%; bottom:2rem; color:rgba(255,255,255,.75); font-size:.66rem; letter-spacing:.22em; }
+.wrap { width:min(1100px,88%); margin:0 auto; }
+.welcome { display:grid; grid-template-columns:1.15fr .85fr; gap:clamp(2rem,7vw,7rem); align-items:center; padding-top:7rem; padding-bottom:7rem; }
+.welcome h2,.sermon-text h2 { font-size:clamp(2rem,4vw,3.3rem); margin:.2rem 0 1.3rem; }
+.welcome-copy>p:not(.eyebrow),.sermon-text>p:not(.eyebrow) { color:var(--muted); max-width:570px; }
+.text-link { display:inline-block; margin-top:1.2rem; color:#78603b; font-weight:700; text-decoration:none; border-bottom:1px solid var(--gold); padding-bottom:.2rem; }
+.text-link span { padding-left:.6rem; }
+.scripture-card { position:relative; padding:3rem; background:var(--sage-light); border:1px solid #dcdece; }
+.quote-mark { position:absolute; top:.5rem; left:1.3rem; font-family:'Libre Baskerville',serif; font-size:5rem; color:#b8ad8f; line-height:1; }
+.scripture-card blockquote { position:relative; margin:1rem 0 1.3rem; font-family:'Libre Baskerville',serif; font-size:1.35rem; line-height:1.7; }
+.scripture-card p { margin:0; color:#807b68; font-size:.68rem; font-weight:700; letter-spacing:.16em; }
+.gather-band { background:var(--forest); color:white; padding:6rem 0; }
+.gather-inner { display:grid; grid-template-columns:.8fr 1.2fr; gap:5rem; align-items:start; }
+.gather-inner h2 { margin:.3rem 0; font-size:clamp(2.5rem,4vw,4rem); }
+.schedule-list { border-top:1px solid rgba(255,255,255,.22); }
+.schedule-item { display:grid; grid-template-columns:.8fr 1.3fr 1fr; align-items:center; gap:1rem; padding:1.05rem 0; border-bottom:1px solid rgba(255,255,255,.2); }
+.schedule-item strong { color:var(--gold-light); font-family:'Libre Baskerville',serif; font-weight:400; }
+.schedule-item span { color:#f2efe7; }
+.schedule-item small { color:#c5c8ba; text-align:right; }
+.gold-link { color:var(--gold-light); border-color:var(--gold); }
+.sermon-feature { display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center; padding-top:7rem; padding-bottom:7rem; }
+.sermon-text p:not(.eyebrow) { margin-bottom:1.8rem; }
+.youtube-card { display:block; background:#e9e3d5; text-decoration:none; box-shadow:0 14px 35px rgba(48,48,35,.12); }
+.youtube-art,.sermon-placeholder { display:flex; min-height:280px; flex-direction:column; align-items:center; justify-content:center; gap:1.2rem; color:white; background:linear-gradient(140deg,rgba(32,47,36,.45),rgba(32,47,36,.82)),url('/images/arizona-desert-hero.jpg') center/cover; }
+.play-button { display:grid; place-items:center; width:68px; height:68px; border-radius:50%; padding-left:4px; background:var(--gold); color:var(--forest-deep); font-size:1.3rem; box-shadow:0 0 0 10px rgba(199,167,106,.23); }
+.youtube-label { letter-spacing:.19em; font-size:.7rem; font-weight:700; }
+.youtube-card-caption { display:flex; justify-content:space-between; padding:1.1rem 1.3rem; color:var(--forest); font-weight:700; font-size:.9rem; }
+.invite-strip { padding:4rem 0; background:#e9eadf; }
+.invite-inner { display:flex; align-items:center; justify-content:space-between; gap:2rem; }
+.invite-inner h2 { margin:0 0 .3rem; font-size:clamp(2rem,4vw,3rem); color:var(--forest); }
+.invite-inner p:not(.eyebrow) { margin:0; color:var(--muted); }
+.site-footer { background:var(--forest-deep); color:#e8e5dc; padding:3.5rem clamp(1.2rem,6vw,6rem) 1.2rem; }
+.footer-main { display:flex; justify-content:space-between; gap:3rem; max-width:1100px; margin:0 auto; padding-bottom:2.5rem; }
+.footer-brand { color:#f4f0e6; }
+.footer-main p { max-width:350px; color:#c3c8bc; font-size:.9rem; }
+.footer-links { display:grid; grid-template-columns:1fr 1fr; gap:.6rem 2rem; align-content:start; }
+.footer-links a { color:#e4dfd2; text-decoration:none; font-size:.88rem; }
+.footer-bottom { max-width:1100px; margin:auto; padding-top:1rem; display:flex; justify-content:space-between; gap:1rem; border-top:1px solid rgba(255,255,255,.17); color:#aeb7a9; font-size:.72rem; }
+.inner-page { min-height:70vh; }
+.page-hero { padding:6.5rem max(6%,calc((100% - 900px)/2)); background:var(--sage-light); }
+.page-hero h1 { margin:0 0 1.2rem; color:var(--forest); font-size:clamp(2.8rem,6vw,5rem); }
+.page-hero>p:last-child { max-width:650px; color:var(--muted); font-size:1.08rem; }
+.prose-section { max-width:760px; margin:0 auto; padding:4rem 1.5rem 6rem; }
+.prose-section h2 { margin:2rem 0 .7rem; color:var(--forest); font-size:1.8rem; }
+.prose-section p { color:var(--muted); }
+.note-box { margin-top:2.5rem; padding:1.5rem 2rem; border-left:3px solid var(--gold); background:#f0ecdf; }
+.note-box p:last-child { margin-bottom:0; }
+.schedule-page { max-width:850px; margin:3rem auto; padding:0 1.5rem; }
+.gather-card { display:flex; align-items:center; gap:2rem; padding:1.8rem 0; border-bottom:1px solid var(--line); }
+.gather-number { color:#b7a274; font-family:'Libre Baskerville',serif; font-size:2.5rem; }
+.gather-card .eyebrow { margin-bottom:.2rem; }
+.gather-card h2 { margin:0; color:var(--forest); font-size:1.65rem; }
+.gather-card p:last-child { margin:.3rem 0 0; color:var(--muted); }
+.schedule-note,.small-note { max-width:850px; margin:0 auto 5rem; padding:0 1.5rem; color:var(--muted); font-size:.85rem; }
+.sermon-page-card { max-width:1000px; margin:4rem auto; display:grid; grid-template-columns:1fr 1fr; background:#ece8dc; }
+.sermon-placeholder { min-height:340px; }
+.sermon-page-copy { padding:3rem; align-self:center; }
+.sermon-page-copy h2 { margin:.2rem 0 1rem; font-size:2rem; color:var(--forest); }
+.sermon-page-copy p:not(.eyebrow) { color:var(--muted); }
+.small-note { margin-top:-2.5rem; }
+.contact-grid { width:min(1050px,88%); margin:4rem auto; display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; }
+.contact-card { padding:2rem; background:#eeecdf; border-top:3px solid var(--gold); }
+.contact-card h2 { font-size:1.6rem; color:var(--forest); }
+.contact-card p:not(.eyebrow) { color:var(--muted); font-size:.9rem; }
+@media(max-width:800px) {
+ .site-header { flex-direction:column; align-items:flex-start; padding-top:1rem; padding-bottom:1rem; gap:1rem; }
+ .site-header nav { width:100%; flex-wrap:wrap; gap:.6rem 1rem; }
+ .site-header nav a { font-size:.8rem; }
+ .hero { min-height:590px; }
+ .hero-content { padding:5rem 0; }
+ .welcome,.gather-inner,.sermon-feature,.sermon-page-card { grid-template-columns:1fr; }
+ .welcome { padding-top:4.5rem; padding-bottom:4.5rem; }
+ .gather-inner { gap:2rem; }
+ .sermon-feature { padding-top:4.5rem; padding-bottom:4.5rem; gap:2rem; }
+ .contact-grid { grid-template-columns:1fr; }
+ .footer-main { flex-direction:column; }
+}
+@media(max-width:520px) {
+ .brand { font-size:.96rem; }
+ .hero h1 { font-size:2.65rem; }
+ .schedule-item { grid-template-columns:.7fr 1.3fr; }
+ .schedule-item small { grid-column:2; text-align:left; }
+ .invite-inner,.footer-bottom { align-items:flex-start; flex-direction:column; }
+ .scripture-card { padding:2.5rem 1.5rem; }
+ .sermon-page-copy { padding:2rem 1.5rem; }
+ .gather-card { gap:1.2rem; }
+}
