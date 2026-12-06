@@ -1,0 +1,15 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { site } from '../data/site';
+---
+<SiteLayout title="Plan Your Visit">
+  <main class="inner-page">
+    <header class="page-hero"><p class="eyebrow">We'd love to meet you</p><h1>Come worship<br /><em>with us.</em></h1><p>Planning your first visit? We'd be glad to welcome you.</p></header>
+    <section class="contact-grid">
+      <article class="contact-card"><p class="eyebrow">Sunday worship</p><h2>11:00 AM</h2><p>Join us for Sunday worship at Church at Witch Wells.</p></article>
+      <article class="contact-card"><p class="eyebrow">Find us</p><h2>Witch Wells, Arizona</h2><p>Contact the church for directions and the best route before setting out.</p></article>
+      <article class="contact-card"><p class="eyebrow">Watch online</p><h2>YouTube</h2><p>Catch up on sermons and stay connected from wherever you are.</p><a class="text-link" href={site.youtube} target="_blank" rel="noopener noreferrer">Visit our channel →</a></article>
+    </section>
+    <p class="small-note">We will add verified contact details, a precise location, and directions once the church approves the information for public display.</p>
+  </main>
+</SiteLayout>
