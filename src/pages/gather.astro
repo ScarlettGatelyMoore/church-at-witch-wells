@@ -1,0 +1,13 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { site } from '../data/site';
+---
+<SiteLayout title="Gather With Us">
+  <main class="inner-page">
+    <header class="page-hero"><p class="eyebrow">Worship · Study · Fellowship</p><h1>Life is better<br /><em>when we gather.</em></h1><p>Join us for worship, Bible study, and time around the table.</p></header>
+    <section class="schedule-page">
+      {site.schedule.map((item, index) => <article class="gather-card"><span class="gather-number">0{index + 1}</span><div><p class="eyebrow">{item.day}</p><h2>{item.event}</h2><p>{item.time}</p></div></article>)}
+    </section>
+    <p class="schedule-note">Please contact the church to confirm gathering details before traveling, especially during inclement weather.</p>
+  </main>
+</SiteLayout>
