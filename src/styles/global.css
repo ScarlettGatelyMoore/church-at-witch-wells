@@ -32,7 +32,7 @@ a { color: inherit; }
 .site-header nav a:hover { color:#9a7945; }
 .site-header nav .nav-visit { padding:.62rem 1rem; background:var(--forest); color:#fff; }
 .hero { min-height:650px; position:relative; display:flex; align-items:center; overflow:hidden; color:#fff; background:#38463a; }
-.hero-photo { position:absolute; inset:0; background-image:linear-gradient(90deg,rgba(23,33,25,.82),rgba(23,33,25,.47) 55%,rgba(23,33,25,.12)),url('/images/arizona-desert-hero.jpg'); background-size:cover; background-position:center 54%; }
+.hero-photo { position:absolute; inset:0; background-image:linear-gradient(90deg,rgba(23,33,25,.82),rgba(23,33,25,.47) 55%,rgba(23,33,25,.12)),url('/images/arizona-sky-road.jpg'); background-size:cover; background-position:center 54%; }
 .hero-shade { position:absolute; inset:0; background:linear-gradient(0deg,rgba(19,28,22,.45),transparent 38%); }
 .hero-content { position:relative; z-index:1; width:min(1120px,90%); margin:0 auto; padding:7rem 0 8rem; }
 .eyebrow { margin:0 0 1rem; color:#917448; text-transform:uppercase; letter-spacing:.18em; font-size:.72rem; font-weight:700; }
@@ -49,6 +49,13 @@ h1 em,h2 em { color:var(--gold); font-weight:400; }
 .button-dark { background:var(--forest); color:white; }
 .hero-caption { position:absolute; right:5%; bottom:2rem; color:rgba(255,255,255,.75); font-size:.66rem; letter-spacing:.22em; }
 .wrap { width:min(1100px,88%); margin:0 auto; }
+.home-event { display:grid; grid-template-columns:1fr .8fr; gap:clamp(2rem,6vw,5rem); align-items:center; margin-top:1rem; margin-bottom:6rem; padding:clamp(2rem,5vw,4rem); background:#eee9dc; border:1px solid var(--line); }
+.home-event h2 { margin:.2rem 0 1rem; color:var(--forest); font-size:clamp(2.2rem,4.4vw,3.7rem); }
+.home-event-copy > p:not(.eyebrow) { max-width:560px; color:var(--muted); }
+.event-meta { display:flex; flex-wrap:wrap; gap:.45rem 1.1rem; margin:1.5rem 0; color:var(--forest); font-size:.88rem; }
+.event-meta strong { color:#80633b; }
+.home-event-art { min-height:300px; display:flex; align-items:flex-end; justify-content:center; padding:2rem; background:linear-gradient(180deg,rgba(30,43,34,.08),rgba(30,43,34,.78)),url('/images/arizona-sky-road.jpg') center/cover; box-shadow:inset 0 0 0 1px rgba(255,255,255,.22); }
+.home-event-art::after { content:'A LITTLE MORE JOY. A LITTLE MORE FELLOWSHIP.'; max-width:260px; color:#fff; text-align:center; font-family:'Libre Baskerville',serif; font-size:1.1rem; letter-spacing:.06em; line-height:1.6; }
 .welcome { display:grid; grid-template-columns:1.15fr .85fr; gap:clamp(2rem,7vw,7rem); align-items:center; padding-top:7rem; padding-bottom:7rem; }
 .welcome h2,.sermon-text h2 { font-size:clamp(2rem,4vw,3.3rem); margin:.2rem 0 1.3rem; }
 .welcome-copy>p:not(.eyebrow),.sermon-text>p:not(.eyebrow) { color:var(--muted); max-width:570px; }
@@ -117,7 +124,9 @@ h1 em,h2 em { color:var(--gold); font-weight:400; }
  .site-header nav a { font-size:.8rem; }
  .hero { min-height:590px; }
  .hero-content { padding:5rem 0; }
- .welcome,.gather-inner,.sermon-feature,.sermon-page-card { grid-template-columns:1fr; }
+ .welcome,.home-event,.gather-inner,.sermon-feature,.sermon-page-card { grid-template-columns:1fr; }
+ .home-event { margin-bottom:4rem; }
+ .home-event-art { min-height:220px; }
  .welcome { padding-top:4.5rem; padding-bottom:4.5rem; }
  .gather-inner { gap:2rem; }
  .sermon-feature { padding-top:4.5rem; padding-bottom:4.5rem; gap:2rem; }
