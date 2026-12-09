@@ -7,6 +7,7 @@ import { site } from '../data/site';
     <header class="page-hero"><p class="eyebrow">We're here to listen</p><h1>Contact the<br /><em>Church Elders.</em></h1><p>Have a question, a prayer request, or something you'd like to share? We'd be glad to hear from you.</p></header>
     <section class="contact-grid">
       <article class="contact-card elders-contact-card"><p class="eyebrow">Reach the church elders directly</p><h2>Email the Elders</h2><p>For questions, concerns, prayer requests, or other church matters, send a message directly to the elders.</p><a class="button button-dark" href="mailto:cawwelders@gmail.com">cawwelders@gmail.com ↗</a></article>
+      <article class="contact-card praise-contact-card"><p class="eyebrow">Gospel &amp; song requests</p><h2>Share a Song</h2><p>Have a gospel song you would love to hear or a music request to share? Send it our way.</p><a class="button button-dark" href="mailto:cawwpraise@gmail.com">cawwpraise@gmail.com ↗</a></article>
       <article class="contact-card"><p class="eyebrow">Sunday worship</p><h2>11:00 AM</h2><p>Join us for Sunday worship at Church at Witch Wells.</p></article>
       <article class="contact-card"><p class="eyebrow">Find us</p><h2>Witch Wells, Arizona</h2><p>Contact the church for directions and the best route before setting out.</p></article>
       <article class="contact-card"><p class="eyebrow">Watch online</p><h2>YouTube</h2><p>Catch up on sermons and stay connected from wherever you are.</p><a class="text-link" href={site.youtube} target="_blank" rel="noopener noreferrer">Visit our channel →</a></article>
@@ -15,6 +16,7 @@ import { site } from '../data/site';
   </main>
   <style>
     .elders-contact-card { grid-column: 1 / -1; border-color: #c6a66b; background: #f8f3e8; }
-    .elders-contact-card .button { display: inline-flex; margin-top: .5rem; }
+    .elders-contact-card .button, .praise-contact-card .button { display: inline-flex; margin-top: .5rem; }
+    .praise-contact-card { border-color: #c6a66b; background: #fffdf7; }
   </style>
 </SiteLayout>
