@@ -92,6 +92,15 @@ import { site } from '../data/site';
       </a>
     </section>
 
+    <section class="elders-contact wrap">
+      <div class="elders-contact-copy">
+        <p class="eyebrow">A question, a prayer request, or just need to reach us?</p>
+        <h2>Contact the<br /><em>Church Elders.</em></h2>
+        <p>We welcome your message. Reach the church elders directly by email.</p>
+      </div>
+      <a class="button button-gold elders-email" href="mailto:cawwelders@gmail.com">Email the Elders <span>→</span><small>cawwelders@gmail.com</small></a>
+    </section>
+
     <section class="invite-strip">
       <div class="wrap invite-inner"><div><p class="eyebrow light">You are welcome here</p><h2>Come worship with us.</h2><p>We look forward to meeting you.</p></div><a class="button button-gold" href="/contact/">Plan Your Visit <span>→</span></a></div>
     </section>
@@ -106,6 +115,14 @@ import { site } from '../data/site';
     .next-event-copy .eyebrow { margin-bottom: .2rem; color: #426c86; }
     .next-event-copy h2 { margin: 0; color: #29382e; font-size: clamp(1.5rem, 3vw, 2.1rem); }
     .next-event-copy p:last-child { margin: .35rem 0 0; color: #5e6258; }
+    .elders-contact { display: flex; justify-content: space-between; align-items: center; gap: 2rem; margin-top: 3rem; margin-bottom: 3rem; padding: clamp(1.5rem, 4vw, 3rem); background: #29382e; color: #f8f0df; border: 1px solid #c6a66b; box-shadow: 0 10px 30px #29382e18; }
+    .elders-contact .eyebrow { color: #e0c58e; }
+    .elders-contact h2 { color: #fff8e9; margin: .25rem 0 .6rem; }
+    .elders-contact h2 em { color: #e0c58e; }
+    .elders-contact-copy > p:last-child { color: #eee5d4; margin-bottom: 0; }
+    .elders-email { flex-shrink: 0; display: flex; flex-direction: column; gap: .35rem; text-align: center; }
+    .elders-email small { font-size: .78rem; font-weight: 500; }
+    @media(max-width: 700px) { .elders-contact { align-items: flex-start; flex-direction: column; } }
     @media(max-width: 700px) {
       .next-event-inner { grid-template-columns: 68px 1fr; gap: 1rem; }
       .next-event-inner > .button { grid-column: 1 / -1; justify-self: start; }
