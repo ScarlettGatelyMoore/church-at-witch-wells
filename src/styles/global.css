@@ -207,3 +207,7 @@ h1 em,h2 em { color:var(--gold); font-weight:400; }
   .about-photo-wrap { max-width:680px; }
   .gather-card { padding:1.25rem 1rem; }
 }
+
+/* Scripture & Encouragement */
+.home-scripture{display:grid;grid-template-columns:1fr .8fr;gap:clamp(2rem,6vw,5rem);align-items:center;padding-top:1rem;padding-bottom:4.5rem}.home-scripture h2{margin:.2rem 0 1rem;color:var(--forest);font-size:clamp(2rem,4vw,3.1rem)}.home-scripture-copy p:not(.eyebrow){max-width:560px;color:var(--muted)}.home-scripture-art{position:relative;display:block;padding:.55rem;background:#f7f1e5;border:1px solid #d8c69e;box-shadow:0 16px 38px rgba(48,48,35,.1);text-decoration:none}.home-scripture-art:before,.home-scripture-art:after{content:'✦';position:absolute;z-index:1;color:var(--gold);font-size:1.2rem}.home-scripture-art:before{top:-.7rem;left:-.5rem}.home-scripture-art:after{right:-.5rem;bottom:-.7rem}.home-scripture-art img{display:block;width:100%;height:auto}.home-scripture-art span{display:block;padding:.7rem .5rem .25rem;color:#856b43;text-align:center;font-size:.7rem;font-weight:700;letter-spacing:.12em}
+@media(max-width:800px){.home-scripture{grid-template-columns:1fr;padding-top:0;padding-bottom:3rem}.home-scripture-art{max-width:600px}}
