@@ -98,7 +98,7 @@ import { site } from '../data/site';
         <h2>Contact the<br /><em>Church Elders.</em></h2>
         <p>We welcome your message. Reach the church elders directly by email.</p>
       </div>
-      <a class="button button-gold elders-email" href="mailto:cawwelders@gmail.com">Email the Elders <span>→</span><small>cawwelders@gmail.com</small></a>
+      <div class="elders-contact-actions"><a class="button button-gold elders-email" href="mailto:cawwelders@gmail.com">Email the Elders <span>→</span><small>cawwelders@gmail.com</small></a><p class="praise-request">Have a gospel or song request? <a href="mailto:cawwpraise@gmail.com">Email cawwpraise@gmail.com</a></p></div>
     </section>
 
     <section class="invite-strip">
@@ -122,6 +122,9 @@ import { site } from '../data/site';
     .elders-contact-copy > p:last-child { color: #eee5d4; margin-bottom: 0; }
     .elders-email { flex-shrink: 0; display: flex; flex-direction: column; gap: .35rem; text-align: center; }
     .elders-email small { font-size: .78rem; font-weight: 500; }
+    .elders-contact-actions { display: flex; flex-direction: column; align-items: center; gap: .85rem; }
+    .praise-request { margin: 0; color: #eee5d4; font-size: .88rem; text-align: center; }
+    .praise-request a { color: #f0d49b; text-decoration: underline; text-underline-offset: 3px; }
     @media(max-width: 700px) { .elders-contact { align-items: flex-start; flex-direction: column; } }
     @media(max-width: 700px) {
       .next-event-inner { grid-template-columns: 68px 1fr; gap: 1rem; }
